@@ -25,7 +25,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q Navigator_AI_Android_Companion_v0.5.zip
+          unzip -q Navigator_AI_Android_Companion_v0.6.zip
           cd NavigatorCompanion
           gradle --no-daemon assembleDebug
 
