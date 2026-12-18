@@ -26,7 +26,7 @@ jobs:
       - name: Extract Android project
         run: |
           unzip -oq TANSA_ORACLE_v1.0.3_SOURCE_FIXED.zip
-          cd NavigatorCompanion
+          ls -la
           gradle --no-daemon assembleDebug
 
       - name: Save APK
